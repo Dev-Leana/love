@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butralog | Transit, douane et logistique</title>
+<link rel="icon" href="img/icone.png">
+<meta name="description" content="Butralog : transit, douane, transport, acconage, entreposage, import-export et billets d’avion.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html"><img src="img/logo-titre.jpg" alt="ButraLog"></a>
+  <nav><a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#services">Services</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <h1>Vos marchandises, du port à destination</h1>
+  <p>Butralog vous accompagne en douane, en transit, dans le transport et la logistique de vos marchandises.</p>
+  <a class="btn" href="#contact">Demander un devis</a>
+</section>
+
+<section id="apropos">
+  <img class="grand-logo" src="img/logo.jpg" alt="Logo ButraLog">
+  <h2>À propos</h2>
+  <p class="texte">Butralog est une entreprise de transit et de logistique. Elle prend en charge les formalités douanières, la manutention, le stockage et l’acheminement de vos marchandises, au national comme à l’international.</p>
+</section>
+
+<section class="gris" id="services">
+  <h2>Nos services</h2>
+  <div class="services">
+<article><img src="img/transit.jpg" onerror="this.onerror=null;this.src='img/transit.svg'" alt="Transit et douane"><h3>Transit et douane</h3><p>Le dédouanement de vos marchandises, à l’import comme à l’export.</p><a href="transit.html">Voir le déroulement</a></article>
+<article><img src="img/transport.jpg" onerror="this.onerror=null;this.src='img/transport.svg'" alt="Transport et logistique"><h3>Transport et logistique</h3><p>L’acheminement de vos marchandises, au national et à l’international.</p><a href="transport.html">Voir le déroulement</a></article>
+<article><img src="img/acconage.jpg" onerror="this.onerror=null;this.src='img/acconage.svg'" alt="Acconage"><h3>Acconage</h3><p>La manutention des marchandises au port.</p><a href="acconage.html">Voir le déroulement</a></article>
+<article><img src="img/entreposage.jpg" onerror="this.onerror=null;this.src='img/entreposage.svg'" alt="Entreposage"><h3>Entreposage</h3><p>Le stockage sécurisé de vos marchandises.</p><a href="entreposage.html">Voir le déroulement</a></article>
+<article><img src="img/import-export.jpg" onerror="this.onerror=null;this.src='img/import-export.svg'" alt="Import et export"><h3>Import et export</h3><p>Un accompagnement complet pour vos expéditions internationales.</p><a href="import-export.html">Voir le déroulement</a></article>
+<article><img src="img/billets.jpg" onerror="this.onerror=null;this.src='img/billets.svg'" alt="Billets d’avion"><h3>Billets d’avion</h3><p>Un accompagnement pour obtenir votre billet d’avion pour la Chine.</p><a href="billets.html">Voir le déroulement</a></article>
+</div>
+</section>
+
+<section id="galerie"><h2>Galerie</h2><div class="galerie"><img src="img/galerie1.jpg" alt="Navire et camions au port" loading="lazy"><img src="img/galerie2.jpg" alt="Chargement d’un conteneur sur camion" loading="lazy"><img src="img/galerie3.jpg" alt="Levage d’un conteneur" loading="lazy"><img src="img/galerie4.jpg" alt="Porte-conteneurs à quai" loading="lazy"><img src="img/galerie5.jpg" alt="Parc à conteneurs" loading="lazy"><img src="img/galerie6.jpg" alt="Chariot de manutention" loading="lazy"></div></section>
+<section class="etapes">
+  <h2>Comment nous travaillons</h2>
+  <ol><li><strong>Votre demande</strong><br>Vous décrivez la marchandise et sa destination.</li><li><strong>Notre devis</strong><br>Nous étudions le dossier et vous proposons une offre.</li><li><strong>Les formalités</strong><br>Nous préparons le dédouanement et le transit.</li><li><strong>La livraison</strong><br>Nous acheminons vos marchandises à destination.</li></ol>
+</section>
+
+<section id="contact">
+  <h2>Demander un devis</h2>
+  <form id="devis" name="devis">
+    <input type="hidden" name="_subject" value="Nouvelle demande de devis - site ButraLog">
+    <label>Votre nom <input id="nom" name="nom" required></label>
+    <label>Votre téléphone <input type="tel" name="telephone" required></label>
+    <label>Service <select id="service" name="service"><option>Transit et douane</option><option>Transport et logistique</option><option>Acconage</option><option>Entreposage</option><option>Import et export</option><option>Billets d’avion</option></select></label>
+    <label>Votre besoin <textarea id="message" name="message" rows="4" required></textarea></label>
+    <button class="btn">Envoyer la demande</button>
+    <button type="button" class="btn" id="btnwa">Ou écrire sur WhatsApp</button>
+    <p id="etat" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><strong>Butralog</strong></p>
+  <p>Adresse : à compléter<br>Téléphone : +237 693 74 55 30<br>E-mail : <a href="mailto:butralog67@gmail.com" style="color:inherit">butralog67@gmail.com</a></p>
+  <p style="margin-top:24px">© 2026 TCHEUSECURE</p>
+</footer>
+<a class="btn wa" href="#contact">Devis rapide</a>
+
+<dialog id="popup"><form method="dialog"><h2 id="popup-titre"></h2><p id="popup-texte"></p><button class="btn">Fermer</button></form></dialog>
+
+<script>
+// Numéro WhatsApp de l'entreprise : indicatif + numéro, sans + ni espaces
+const WHATSAPP = "237693745530";
+const $ = id => document.getElementById(id);
+const i = ['transit', 'transport', 'acconage', 'entreposage', 'import-export', 'billets'].indexOf(new URLSearchParams(location.search).get("s"));
+if (i >= 0) $("service").selectedIndex = i;
+document.querySelectorAll("[data-s]").forEach(a => a.onclick = () => $("service").value = a.dataset.s);
+$("btnwa").onclick = () => {
+  if (!$("devis").reportValidity()) return;
+  const t = `Bonjour, je suis ${$("nom").value}. Service : ${$("service").value}. ${$("message").value}`;
+  location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+};
+function popup(titre, texte) {
+  $("popup-titre").textContent = titre;
+  $("popup-texte").textContent = texte;
+  $("popup").showModal();
+}
+$("devis").onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, bouton = f.querySelector("button");
+  if (!location.protocol.startsWith("http")) return popup("⚠️ Site pas encore en ligne", "Vous l’avez ouvert comme fichier. Mettez-le sur Netlify, puis ouvrez le lien https.");
+  bouton.disabled = true; bouton.textContent = "Envoi en cours…";
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/butralog67@gmail.com", { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(f) });
+    const d = await r.json();
+    if (!r.ok || String(d.success) !== "true") throw new Error(d.message);
+    f.reset(); popup("✅ Message envoyé", "Merci ! Votre demande est bien partie. Nous vous recontacterons.");
+  } catch (err) {
+    popup("❌ Message non envoyé", "Détail : " + err.message);
+  }
+  bouton.disabled = false; bouton.textContent = "Envoyer la demande";
+};
+</script>
+</body>
+</html>
